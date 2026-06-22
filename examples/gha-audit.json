@@ -1,0 +1,7 @@
+{
+  "examples/insecure.yml": [
+    {"rule": "GHA001", "severity": "HIGH", "message": "uses 'pull_request_target' with secrets and a write token", "location": null},
+    {"rule": "GHA002", "severity": "MEDIUM", "message": "action 'actions/checkout@v4' is pinned to a tag, not a commit SHA", "location": "build"},
+    {"rule": "GHA003", "severity": "HIGH", "message": "untrusted 'github.event.pull_request.title' interpolated into a run step", "location": "build"}
+  ]
+}

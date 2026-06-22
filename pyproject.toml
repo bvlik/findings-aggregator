@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "findings-aggregator"
+version = "0.1.0"
+description = "Merge JSON output from many security scanners into one unified Markdown/HTML report (stdlib only)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Bvlik" }]
+keywords = ["security", "reporting", "devsecops", "sarif", "aggregator"]
+
+[project.scripts]
+findings-agg = "findingsagg.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

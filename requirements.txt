@@ -1,0 +1,3 @@
+# findings-aggregator has no runtime dependencies - standard library only
+# (json, html, collections). This file exists so CI can run a uniform
+# `pip install -r requirements.txt` step.

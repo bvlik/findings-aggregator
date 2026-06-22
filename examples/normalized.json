@@ -1,0 +1,7 @@
+{
+  "source": "aws-security-audit",
+  "findings": [
+    {"id": "S3-PUBLIC", "severity": "high", "message": "bucket 'logs-prod' is publicly readable", "location": "s3://logs-prod"},
+    {"id": "IAM-MFA", "severity": "medium", "message": "user 'deploy' has no MFA device", "location": "iam/deploy"}
+  ]
+}

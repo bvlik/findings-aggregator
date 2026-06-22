@@ -1,0 +1,8 @@
+{
+  "header": {"alg": "none"},
+  "payload": {"sub": "admin"},
+  "findings": [
+    {"code": "JWT-ALG-NONE", "severity": "CRITICAL", "message": "alg is 'none': the signature is not verified"},
+    {"code": "JWT-NO-EXP", "severity": "HIGH", "message": "no 'exp' claim: the token never expires"}
+  ]
+}
